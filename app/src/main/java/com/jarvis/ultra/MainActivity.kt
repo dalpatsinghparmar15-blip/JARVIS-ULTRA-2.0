@@ -1,17 +1,16 @@
 
 package com.jarvis.ultra
-import com.google.firebase.Firebase
-import com.google.firebase.ai.ai
-import com.google.firebase.ai.type.GenerativeBackend
 import android.app.Activity
 import android.os.Bundle
 import android.graphics.Color
 import android.view.Gravity
 import android.widget.*
 import android.view.ViewGroup
-import android.view.inputmethod.EditorInfo
+
 import com.google.firebase.Firebase
-import com.google.firebase.ai.GenerativeBackend
+import com.google.firebase.ai.ai
+import com.google.firebase.ai.type.GenerativeBackend
+
 import kotlinx.coroutines.*
 
 class MainActivity : Activity() {
