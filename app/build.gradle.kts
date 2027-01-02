@@ -30,6 +30,6 @@ dependencies {
     implementation(platform("com.google.firebase:firebase-bom:34.0.0"))
     implementation("com.google.firebase:firebase-ai")
     implementation("com.google.firebase:firebase-functions")
-}
+}implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
 
 
