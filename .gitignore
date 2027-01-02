@@ -1,0 +1,8 @@
+
+# Private signing files
+release-base64.txt
+release-cert.pem
+release-key.pem
+release.p12
+release-check.p12
+app/release.jks
