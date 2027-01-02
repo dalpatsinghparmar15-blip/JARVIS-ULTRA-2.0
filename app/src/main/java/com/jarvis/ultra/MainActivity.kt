@@ -1,6 +1,8 @@
 
 package com.jarvis.ultra
-
+import com.google.firebase.Firebase
+import com.google.firebase.ai.ai
+import com.google.firebase.ai.type.GenerativeBackend
 import android.app.Activity
 import android.os.Bundle
 import android.graphics.Color
