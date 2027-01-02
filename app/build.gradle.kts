@@ -30,7 +30,7 @@ android {
                 !alias.isNullOrBlank() &&
                 !keyPass.isNullOrBlank()
             ) {
-                storeFile = file(keystorePath)
+                storeFile = rootProject.file(keystorePath)
                 storePassword = storePass
                 keyAlias = alias
                 keyPassword = keyPass
